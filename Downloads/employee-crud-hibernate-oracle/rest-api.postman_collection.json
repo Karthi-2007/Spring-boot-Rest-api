@@ -1,0 +1,165 @@
+{
+  "info": {
+    "_postman_id": "173b8af3-479e-4b63-844d-012c59d17a55",
+    "name": "rest-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56581662",
+    "_collection_link": "https://go.postman.co/collection/56581662-173b8af3-479e-4b63-844d-012c59d17a55?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get All Employee",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "  {\r\n        \"name\": \"Karthikeyan S\",\r\n        \"email\": \"Karthikeyan@gmail.com\",\r\n        \"department\": \"IT\",\r\n        \"salary\": 120000,\r\n        \"joinDate\": \"2026-07-01\"\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get One Employee",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "  {\r\n        \"name\": \"Karthikeyan S\",\r\n        \"email\": \"Karthikeyan@gmail.com\",\r\n        \"department\": \"IT\",\r\n        \"salary\": 120000,\r\n        \"joinDate\": \"2026-07-01\"\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create One Employee",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "  {\r\n        \"name\": \"Hariharan A\",\r\n        \"email\": \"Hariharan@gmail.com\",\r\n        \"department\": \"IT\",\r\n        \"salary\": 50000,\r\n        \"joinDate\": \"2026-07-02\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update One Employee",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "  {\r\n        \"name\": \"Hariharan A\",\r\n        \"email\": \"Hariharan@gmail.com\",\r\n        \"department\": \"IT\",\r\n        \"salary\": 50000,\r\n        \"joinDate\": \"2026-07-02\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete One Employee",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "  {\r\n        \"name\": \"Hariharan A\",\r\n        \"email\": \"Hariharan@gmail.com\",\r\n        \"department\": \"IT\",\r\n        \"salary\": 50000,\r\n        \"joinDate\": \"2026-07-02\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
